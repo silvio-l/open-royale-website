@@ -4,12 +4,12 @@
   "meilensteine": [
     {
       "id": "0.1.0",
-      "name": "Technischer Prototyp",
+      "name": "Erste Runde im Heimnetz",
       "phasen": [
         0,
         1
       ],
-      "beschreibung": "LAN-Server, mehrere Clients und Bots laufen; Builds für macOS, Windows und Linux.",
+      "beschreibung": "Mehrere Spieler und Bots in einer gemeinsamen Runde, spielbar auf Mac, Windows und Linux.",
       "anforderungen": 355,
       "verified": 314,
       "partial": 41,
@@ -23,11 +23,11 @@
     },
     {
       "id": "0.2.0",
-      "name": "Movement-Prototyp",
+      "name": "Bewegung und Figuren",
       "phasen": [
         2
       ],
-      "beschreibung": "Bewegung mit echtem Charakter, Animationen und Kamera.",
+      "beschreibung": "Echte Spielfiguren mit Animationen, flüssiger Bewegung und guter Kamera.",
       "anforderungen": 114,
       "verified": 19,
       "partial": 22,
@@ -42,11 +42,11 @@
     },
     {
       "id": "0.3.0",
-      "name": "Vollständige Solo-Runde",
+      "name": "Die erste komplette Runde",
       "phasen": [
         3
       ],
-      "beschreibung": "Bus oder Luftschiff, Zone, Loot, Kampf, Bots und Sieg.",
+      "beschreibung": "Absprung über der Insel, Zone, Beute, Kampf, Bots und Sieg.",
       "anforderungen": 375,
       "verified": 0,
       "partial": 42,
@@ -60,11 +60,11 @@
     },
     {
       "id": "0.4.0",
-      "name": "Premium Vertical Slice",
+      "name": "Die erste Insel",
       "phasen": [
         4
       ],
-      "beschreibung": "Erste echte Karte mit Grafik, Audio und Effekten.",
+      "beschreibung": "Eine vollständige Karte mit eigenem Look, Klang und Effekten.",
       "anforderungen": 435,
       "verified": 0,
       "partial": 45,
@@ -83,7 +83,7 @@
       "phasen": [
         5
       ],
-      "beschreibung": "Teams, Modi, Regelprofile, Jugendschutz und Self-Hosting.",
+      "beschreibung": "Teams, Spielmodi, eigene Regeln, Jugendschutz und eigene Server.",
       "anforderungen": 176,
       "verified": 2,
       "partial": 41,
@@ -102,7 +102,7 @@
       "phasen": [
         6
       ],
-      "beschreibung": "Profile, XP, Ränge, Auszeichnungen und Ranglisten.",
+      "beschreibung": "Profile, Erfahrungspunkte, Ränge, Auszeichnungen und Ranglisten.",
       "anforderungen": 138,
       "verified": 0,
       "partial": 5,
@@ -116,14 +116,14 @@
     },
     {
       "id": "1.0.0",
-      "name": "Core Release",
+      "name": "Version 1.0",
       "phasen": [
         7
       ],
-      "beschreibung": "Alle verbindlichen Abnahmekriterien des Kernspiels.",
-      "anforderungen": 222,
+      "beschreibung": "Das vollständige Spiel mit allem, was oben steht.",
+      "anforderungen": 223,
       "verified": 1,
-      "partial": 82,
+      "partial": 83,
       "missing": 139,
       "fortschritt_prozent": 0,
       "abnahme": "nicht abgenommen",
@@ -137,11 +137,11 @@
     },
     {
       "id": "phase-8",
-      "name": "Roadmap Phase 8",
+      "name": "Danach",
       "phasen": [
         8
       ],
-      "beschreibung": "Langfristig; wird vor Beginn weiter zerlegt.",
+      "beschreibung": "Weitere Ideen, die wir später genauer planen.",
       "anforderungen": 169,
       "verified": 0,
       "partial": 0,
@@ -153,11 +153,11 @@
     },
     {
       "id": "phase-9",
-      "name": "Roadmap Phase 9",
+      "name": "Langfristig",
       "phasen": [
         9
       ],
-      "beschreibung": "Langfristig; wird vor Beginn weiter zerlegt.",
+      "beschreibung": "Weitere Ideen, die wir später genauer planen.",
       "anforderungen": 66,
       "verified": 0,
       "partial": 0,
