@@ -1,0 +1,171 @@
+{
+  "stand": "2026-12-15",
+  "quelle": "docs/requirements, docs/planning/acceptance.json",
+  "meilensteine": [
+    {
+      "id": "0.1.0",
+      "name": "Technischer Prototyp",
+      "phasen": [
+        0,
+        1
+      ],
+      "beschreibung": "LAN-Server, mehrere Clients und Bots laufen; Builds für macOS, Windows und Linux.",
+      "anforderungen": 355,
+      "verified": 314,
+      "partial": 41,
+      "missing": 0,
+      "fortschritt_prozent": 88,
+      "abnahme": "abgenommen",
+      "abgenommen": true,
+      "acc_issues": [
+        54
+      ]
+    },
+    {
+      "id": "0.2.0",
+      "name": "Movement-Prototyp",
+      "phasen": [
+        2
+      ],
+      "beschreibung": "Bewegung mit echtem Charakter, Animationen und Kamera.",
+      "anforderungen": 114,
+      "verified": 19,
+      "partial": 22,
+      "missing": 73,
+      "fortschritt_prozent": 16,
+      "abnahme": "nicht abgenommen",
+      "abgenommen": false,
+      "acc_issues": [
+        92,
+        70
+      ]
+    },
+    {
+      "id": "0.3.0",
+      "name": "Vollständige Solo-Runde",
+      "phasen": [
+        3
+      ],
+      "beschreibung": "Bus oder Luftschiff, Zone, Loot, Kampf, Bots und Sieg.",
+      "anforderungen": 375,
+      "verified": 0,
+      "partial": 42,
+      "missing": 333,
+      "fortschritt_prozent": 0,
+      "abnahme": "nicht abgenommen",
+      "abgenommen": false,
+      "acc_issues": [
+        171
+      ]
+    },
+    {
+      "id": "0.4.0",
+      "name": "Premium Vertical Slice",
+      "phasen": [
+        4
+      ],
+      "beschreibung": "Erste echte Karte mit Grafik, Audio und Effekten.",
+      "anforderungen": 435,
+      "verified": 0,
+      "partial": 45,
+      "missing": 390,
+      "fortschritt_prozent": 0,
+      "abnahme": "nicht abgenommen",
+      "abgenommen": false,
+      "acc_issues": [
+        260,
+        257
+      ]
+    },
+    {
+      "id": "0.5.0",
+      "name": "Family Royale",
+      "phasen": [
+        5
+      ],
+      "beschreibung": "Teams, Modi, Regelprofile, Jugendschutz und Self-Hosting.",
+      "anforderungen": 176,
+      "verified": 2,
+      "partial": 41,
+      "missing": 133,
+      "fortschritt_prozent": 1,
+      "abnahme": "nicht abgenommen",
+      "abgenommen": false,
+      "acc_issues": [
+        315,
+        313
+      ]
+    },
+    {
+      "id": "0.6.0",
+      "name": "Karriere",
+      "phasen": [
+        6
+      ],
+      "beschreibung": "Profile, XP, Ränge, Auszeichnungen und Ranglisten.",
+      "anforderungen": 138,
+      "verified": 0,
+      "partial": 5,
+      "missing": 133,
+      "fortschritt_prozent": 0,
+      "abnahme": "nicht abgenommen",
+      "abgenommen": false,
+      "acc_issues": [
+        350
+      ]
+    },
+    {
+      "id": "1.0.0",
+      "name": "Core Release",
+      "phasen": [
+        7
+      ],
+      "beschreibung": "Alle verbindlichen Abnahmekriterien des Kernspiels.",
+      "anforderungen": 222,
+      "verified": 1,
+      "partial": 82,
+      "missing": 139,
+      "fortschritt_prozent": 0,
+      "abnahme": "nicht abgenommen",
+      "abgenommen": false,
+      "acc_issues": [
+        426,
+        424,
+        419,
+        420
+      ]
+    },
+    {
+      "id": "phase-8",
+      "name": "Roadmap Phase 8",
+      "phasen": [
+        8
+      ],
+      "beschreibung": "Langfristig; wird vor Beginn weiter zerlegt.",
+      "anforderungen": 169,
+      "verified": 0,
+      "partial": 0,
+      "missing": 169,
+      "fortschritt_prozent": 0,
+      "abnahme": "keine Abnahme vorgesehen",
+      "abgenommen": false,
+      "acc_issues": []
+    },
+    {
+      "id": "phase-9",
+      "name": "Roadmap Phase 9",
+      "phasen": [
+        9
+      ],
+      "beschreibung": "Langfristig; wird vor Beginn weiter zerlegt.",
+      "anforderungen": 66,
+      "verified": 0,
+      "partial": 0,
+      "missing": 66,
+      "fortschritt_prozent": 0,
+      "abnahme": "keine Abnahme vorgesehen",
+      "abgenommen": false,
+      "acc_issues": []
+    }
+  ]
+}

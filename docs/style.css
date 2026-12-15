@@ -1,0 +1,2134 @@
+/* Open Royale – Website Design System (Farbwelt 04, Seed 682, #684)
+ * Static HTML/CSS only: zero scripts, zero external requests, hard 0px edges.
+ * Self-hosted typeface: Space Grotesk (SIL Open Font License 1.1).
+ */
+
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("assets/fonts/space-grotesk-400.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("assets/fonts/space-grotesk-600.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("assets/fonts/space-grotesk-700.woff2") format("woff2");
+}
+
+:root {
+  color-scheme: dark;
+
+  /* Farbwelt 04 – Dunkles, analoges Türkis (gemessene WCAG-Kontraste in der Designsystem-Doku) */
+  --bg: #010d0c;
+  --surface: #021d1c;
+  --text: #f9efde;
+  --text-muted: #9fafae;
+  --primary: #00c0bc;
+  --on-primary: #120919;
+  --secondary: #83b6c9;
+  --link: #3ac790;
+  --focus: #ce5c6e;
+  --border: #6c8786;
+  --success: #88bd86;
+  --warning: #d7a062;
+  --error: #f7a2a6;
+  --info: #92c9ff;
+
+  /* Markenanker (Gold ausschließlich für Wortmarke und Embleme, K11) */
+  --brand-night: #0b1237;
+  --brand-gold: #fdde05;
+  --brand-teal: #06bdb5;
+
+  /* Abwärtskompatible Token-Aliasse für bestehende Unterseiten (#685, #686) */
+  --night: var(--bg);
+  --panel: var(--surface);
+  --ink: var(--on-primary);
+  --teal: var(--primary);
+  --cream: var(--text);
+  --muted: var(--text-muted);
+  --rule: var(--border);
+
+  /* Layout- und Abstands-Tokens (4-px-Raster) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-18: 4.5rem;
+  --gutter: clamp(1rem, 3vw, 3rem);
+  --container-max: 85rem;
+
+  font-family: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  font-size: 100%;
+  background: var(--bg);
+  color: var(--text);
+}
+
+@media (min-width: 120rem) {
+  :root {
+    --container-max: 110rem;
+    --gutter: clamp(2.5rem, 4vw, 5rem);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  border-radius: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  overflow-x: clip;
+}
+
+/* Typografie und Lesespalte (max. 68 Zeichen auch auf Ultrawide) */
+h1,
+h2,
+h3 {
+  color: var(--text);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+  margin: 0 0 var(--space-4);
+}
+
+h1 {
+  font-size: clamp(2.25rem, 4.4vw, 4.5rem);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+}
+
+h2 {
+  font-size: clamp(1.65rem, 2.5vw, 2.5rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+h3 {
+  font-size: clamp(1.2rem, 1.45vw, 1.5rem);
+  line-height: 1.22;
+  letter-spacing: -0.01em;
+}
+
+p,
+li,
+dd {
+  color: var(--text-muted);
+  max-width: 62ch;
+}
+
+p {
+  margin: 0 0 var(--space-4);
+}
+
+strong {
+  color: var(--text);
+  font-weight: 700;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.92em;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  padding: 0.1rem 0.35rem;
+}
+
+/* Fokusring: nie entfernen, immer 3 px --focus mit 2 px Abstand */
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* Textlinks: immer unterstrichen (--link) */
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+}
+
+a:hover {
+  color: var(--text);
+  text-decoration-thickness: 2px;
+}
+
+a:active {
+  color: var(--text);
+  text-decoration-thickness: 2px;
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  color: var(--link);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.24em;
+}
+
+.text-link:hover {
+  color: var(--text);
+  text-decoration-thickness: 2px;
+}
+
+/* Skip-Link */
+.skip {
+  position: fixed;
+  top: var(--space-3);
+  left: var(--space-4);
+  z-index: 100;
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: var(--space-2) var(--space-4);
+  background: var(--bg);
+  color: var(--text);
+  border: 2px solid var(--border);
+  font-weight: 700;
+  text-decoration: none;
+  transform: translateY(-200%);
+}
+
+.skip:focus,
+.skip:focus-visible {
+  transform: none;
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* Container & Haupt-Grid (erlaubt Full-Bleed-Bühnen ohne 100vw-Überlauf) */
+.wrap {
+  width: min(100% - 2 * var(--gutter), var(--container-max));
+  margin-inline: auto;
+}
+
+.site-main {
+  flex: 1;
+  display: grid;
+  grid-template-columns:
+    [full-start] minmax(var(--gutter), 1fr)
+    [content-start] min(100% - 2 * var(--gutter), var(--container-max)) [content-end]
+    minmax(var(--gutter), 1fr) [full-end];
+  align-content: start;
+  padding-bottom: var(--space-18);
+}
+
+.site-main > * {
+  grid-column: content;
+  min-width: 0;
+}
+
+.site-main > .full-bleed {
+  grid-column: full;
+}
+
+/* Nicht-Startseiten erhalten im bestehenden Aufbau sauberen Kopfabstand */
+.site-main > .intro:first-child {
+  margin-top: clamp(2rem, 4vw, 3.5rem);
+}
+
+section,
+article,
+div,
+figure {
+  min-width: 0;
+}
+
+/* Kopfzeile und Navigation */
+.site-header {
+  position: relative;
+  z-index: 40;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4) var(--space-8);
+  padding-block: var(--space-3);
+}
+
+.site-header .brand-mark {
+  position: relative;
+  z-index: 60;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  text-decoration: none;
+  color: var(--text);
+}
+
+.brand-logo {
+  display: block;
+  width: clamp(8.75rem, 11vw, 11rem);
+  height: auto;
+}
+
+.footer-logo {
+  width: 12.5rem;
+}
+
+/* Desktop-Navigation (ab 900 px offen, fünf Einträge) */
+.site-nav {
+  display: none;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-6);
+}
+
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding-inline: var(--space-1);
+  color: var(--text);
+  font-weight: 600;
+  font-size: 0.98rem;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+}
+
+.site-nav a:hover {
+  color: var(--primary);
+  border-bottom-color: var(--border);
+}
+
+.site-nav a[aria-current="page"] {
+  color: var(--text);
+  font-weight: 700;
+  border-bottom-color: var(--primary);
+}
+
+/* Mobiles Menü (< 900 px, ohne Skript über <details>/<summary>, K1) */
+.mobile-menu {
+  display: block;
+}
+
+.menu-toggle {
+  position: relative;
+  z-index: 60;
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0.6rem 0.95rem;
+  background: var(--bg);
+  color: var(--text);
+  border: 2px solid var(--secondary);
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.menu-toggle::-webkit-details-marker {
+  display: none;
+}
+
+.menu-toggle:hover {
+  background: rgba(131, 182, 201, 0.12);
+}
+
+.menu-toggle-closed,
+.menu-toggle-open {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.menu-toggle-open {
+  display: none;
+}
+
+.mobile-menu[open] .menu-toggle-closed {
+  display: none;
+}
+
+.mobile-menu[open] .menu-toggle-open {
+  display: inline-flex;
+}
+
+/* Nur im mobilen Layout darf das offene Menü die Seite sperren. */
+@media (width < 56.25rem) {
+  html:has(.mobile-menu[open]) {
+    overflow: hidden;
+  }
+
+  body:has(.mobile-menu[open]) > :is(.skip, main, footer) {
+    display: none;
+  }
+}
+
+/* Eigener Scrollbereich unter der Kopfzeile hält fokussierte Links sichtbar. */
+.mobile-menu-panel {
+  position: absolute;
+  inset: 100% 0 auto;
+  height: calc(100vh - 100%);
+  height: calc(100dvh - 100%);
+  z-index: 50;
+  background: var(--bg);
+  overflow-y: auto;
+  padding: 0 var(--gutter) var(--space-8);
+  border-top: 1px solid var(--border);
+}
+
+.mobile-menu-inner {
+  width: min(100%, 38rem);
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  border-top: 1px solid var(--border);
+  padding-top: var(--space-6);
+}
+
+.mobile-menu-heading {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.1;
+  margin: 0;
+}
+
+.mobile-nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--border);
+}
+
+.mobile-nav-list li {
+  margin: 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.mobile-nav-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 3.35rem;
+  padding: var(--space-3) var(--space-4);
+  color: var(--text);
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-left: 4px solid transparent;
+}
+
+.mobile-nav-link:hover {
+  background: var(--surface);
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.mobile-nav-link[aria-current="page"] {
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 700;
+  border-left-color: var(--primary);
+}
+
+.mobile-nav-arrow {
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.mobile-nav-link[aria-current="page"] .mobile-nav-arrow {
+  color: var(--primary);
+}
+
+.mobile-menu-sketch {
+  padding-top: var(--space-2);
+}
+
+.mobile-menu-claim {
+  color: var(--text-muted);
+  font-size: 1rem;
+  margin-bottom: var(--space-3);
+}
+
+.mobile-airship-svg {
+  display: block;
+  width: min(100%, 19rem);
+  height: auto;
+  color: var(--text);
+}
+
+.mobile-menu-foot {
+  border-top: 1px solid var(--border);
+  padding-top: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.mobile-legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.mobile-legal a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  font-weight: 600;
+}
+
+.mobile-license {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+@media (min-width: 56.25rem) {
+  .site-nav {
+    display: flex;
+  }
+
+  .mobile-menu {
+    display: none;
+  }
+}
+
+/* Überzeile / Kicker */
+.kicker,
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  font-size: 0.8125rem;
+  line-height: 1.3;
+  margin: 0 0 var(--space-3);
+}
+
+.kicker::before {
+  content: "";
+  display: inline-block;
+  width: 3px;
+  height: 1em;
+  background: var(--primary);
+  flex: none;
+}
+
+.eyebrow {
+  color: var(--primary);
+}
+
+/* Bedienelemente & Zustände (Normal / Hover / Fokus / Aktiv / Deaktiviert) */
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-4);
+  margin-top: var(--space-6);
+}
+
+.btn,
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-width: 2.75rem;
+  min-height: 2.875rem;
+  padding: 0.75rem 1.35rem;
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-primary,
+.button {
+  background: var(--primary);
+  color: var(--on-primary);
+  border: 2px solid var(--primary);
+}
+
+.btn-primary:hover,
+.button:hover {
+  background: var(--primary);
+  color: var(--on-primary);
+  border-color: var(--text);
+  text-decoration: none;
+}
+
+.btn-primary:active,
+.button:active {
+  background: var(--bg);
+  color: var(--text);
+  border-color: var(--primary);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--secondary);
+  border: 2px solid var(--secondary);
+}
+
+.btn-secondary:hover {
+  background: rgba(131, 182, 201, 0.12);
+  color: var(--text);
+  border-color: var(--secondary);
+  text-decoration: none;
+}
+
+.btn-secondary:active {
+  background: var(--bg);
+  color: var(--text);
+  border-color: var(--info);
+}
+
+.btn-disabled,
+.btn[aria-disabled="true"],
+.button[aria-disabled="true"] {
+  background: transparent;
+  color: var(--text-muted);
+  border: 2px solid var(--border);
+  cursor: not-allowed;
+  text-decoration: none;
+}
+
+/* Karten, Oberflächen und Hinweisboxen */
+.card,
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: var(--space-4);
+}
+
+@media (min-width: 64rem) {
+  .card,
+  .panel {
+    padding: var(--space-6);
+  }
+}
+
+.card-featured,
+.panel-featured {
+  border: 2px solid var(--primary);
+}
+
+.card h3,
+.panel h3 {
+  margin: 0 0 var(--space-2);
+}
+
+.card h3 a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+}
+
+.card p:last-child,
+.panel p:last-child {
+  margin-bottom: 0;
+}
+
+.card-action {
+  margin-top: auto;
+  padding-top: var(--space-3);
+}
+
+.notice {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--warning);
+  padding: var(--space-3) var(--space-4);
+  color: var(--text);
+}
+
+.empty-state {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: var(--space-6);
+}
+
+/* Eingabefelder & Fehlerzustand (gemeinsame Komponente laut Designsystem) */
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.field-input {
+  min-height: 2.75rem;
+  padding: 0.65rem 0.85rem;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  font: inherit;
+}
+
+.field-error .field-input {
+  border: 2px solid var(--error);
+}
+
+.field-error-text {
+  color: var(--error);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+/* Aufklappliste (<details>/<summary>, + geschlossen / – offen, für #685 FAQ) */
+.accordion details {
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.accordion details + details {
+  margin-top: var(--space-3);
+}
+
+.accordion summary {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: 2.875rem;
+  padding: var(--space-3) var(--space-4);
+  color: var(--text);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+.accordion summary::after {
+  content: "+";
+  color: var(--primary);
+  font-size: 1.35rem;
+  line-height: 1;
+}
+
+.accordion details[open] summary::after {
+  content: "–";
+}
+
+/* Statuslabels (immer Symbol + Text + Statusfarbe, K5/K6) */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.65rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: normal;
+}
+
+.status-icon {
+  flex: none;
+}
+
+.status-done {
+  color: var(--success);
+  border-color: var(--success);
+}
+
+.status-active,
+.status-locked {
+  color: var(--warning);
+  border-color: var(--warning);
+}
+
+.status-planned,
+.status-info {
+  color: var(--info);
+  border-color: var(--info);
+}
+
+.status-error {
+  color: var(--error);
+  border-color: var(--error);
+}
+
+/* Fortschrittsbalken (Spur --surface mit 1 px --border, Füllung --primary; leer sichtbar) */
+progress {
+  appearance: none;
+  -webkit-appearance: none;
+  display: block;
+  width: 100%;
+  height: 0.75rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--primary);
+}
+
+progress::-webkit-progress-bar {
+  background: var(--surface);
+}
+
+progress::-webkit-progress-value {
+  background: var(--primary);
+}
+
+progress::-moz-progress-bar {
+  background: var(--primary);
+}
+
+/* Medien-Kennzeichnung: Illustration vs. Echte Spielansicht */
+figure {
+  margin: 0;
+}
+
+figcaption {
+  margin-top: var(--space-2);
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  line-height: 1.45;
+  max-width: 68ch;
+}
+
+.media-tag {
+  position: absolute;
+  top: var(--space-3);
+  left: var(--space-3);
+  padding: 0.25rem 0.6rem;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.media-tag-screenshot {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.media-tag-illustration {
+  border-color: var(--secondary);
+  color: var(--secondary);
+}
+
+/* Szene 1: Held-Bühne (Mobil: Text -> Aktionen -> Bild; Desktop: 2 Spalten; Ultrawide: volle Bühne) */
+.hero-stage {
+  background:
+    linear-gradient(90deg, rgba(108, 135, 134, 0.12) 1px, transparent 1px) 0 0 / 7.5rem 7.5rem,
+    linear-gradient(180deg, rgba(108, 135, 134, 0.08) 1px, transparent 1px) 0 0 / 7.5rem 7.5rem,
+    radial-gradient(circle at 72% 44%, rgba(0, 192, 188, 0.16), transparent 54%),
+    linear-gradient(180deg, var(--surface) 0%, var(--bg) 100%);
+  border-bottom: 1px solid var(--border);
+  padding-block: clamp(2rem, 5vw, 4.5rem);
+  padding-inline: var(--gutter);
+}
+
+.hero-grid {
+  width: min(100%, var(--container-max));
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+  align-items: center;
+}
+
+.hero-line {
+  display: block;
+}
+
+.hero-lead {
+  color: var(--text);
+  font-size: clamp(1.125rem, 1.6vw, 1.35rem);
+  font-weight: 600;
+  margin-bottom: var(--space-3);
+  max-width: 48ch;
+}
+
+.hero-body {
+  color: var(--text-muted);
+  max-width: 56ch;
+  margin-bottom: var(--space-4);
+}
+
+.hero-status {
+  margin-bottom: var(--space-2);
+}
+
+.hero-art-frame {
+  position: relative;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  overflow: hidden;
+}
+
+.hero-art-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Mobil (< 600 px): Aktionen volle Breite */
+@media (max-width: 37.4375rem) {
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+}
+
+/* Desktop (ab 1024 px): zweispaltige Bühne */
+@media (min-width: 64rem) {
+  .hero-grid {
+    grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.18fr);
+    gap: clamp(2rem, 4vw, 4.5rem);
+  }
+}
+
+/* Ultrawide (ab 1920 px): zweizeiliges h1, linke Achse bündig mit 1760-px-Container, Bildbühne weit rechts */
+@media (min-width: 120rem) {
+  .hero-stage {
+    display: grid;
+    grid-template-columns:
+      minmax(var(--gutter), 1fr)
+      [hero-left] min(100% - 2 * var(--gutter), var(--container-max))
+      [hero-right] minmax(var(--gutter), 1fr);
+    padding-inline: 0;
+  }
+
+  .hero-grid {
+    grid-column: hero-left / -1;
+    width: auto;
+    margin-inline: 0;
+    padding-right: var(--gutter);
+    grid-template-columns: minmax(46rem, 50rem) minmax(0, 1fr);
+    gap: 4.5rem;
+  }
+
+  .hero-art-frame {
+    max-width: 86rem;
+  }
+
+  .hero-line {
+    display: inline;
+  }
+
+  .hero-line-own {
+    display: block;
+  }
+}
+
+/* Startseiten-Hero als Key-Art: Spielfiguren vor der Spielwelt, die über die Schrägkante hinausragen.
+   Bilder: tools/website/hero_render (echte Spielgrafik). Figuren teilen einen Maßstab (Höhe in % der Bühne). */
+.hero-keyart {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse at 78% 60%, rgba(0, 192, 188, 0.18), transparent 60%),
+    linear-gradient(180deg, var(--surface) 0%, var(--bg) 100%);
+  padding-bottom: 0;
+}
+
+.hero-keyart .hero-copy {
+  position: relative;
+  z-index: 3;
+}
+
+.hero-cast {
+  position: relative;
+  margin: 0 calc(-1 * var(--gutter));
+}
+
+.hero-world {
+  position: absolute;
+  inset: 0;
+  clip-path: polygon(0 14%, 100% 0, 100% 100%, 0 100%);
+  background: var(--bg);
+}
+
+.hero-cast::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  clip-path: polygon(0 calc(14% - 6px), 100% calc(0% - 6px), 100% 100%, 0 100%);
+  background: var(--brand-teal);
+  transform: translateY(-6px);
+}
+
+.hero-world img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 45%;
+}
+
+.hero-world::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, transparent 55%, rgba(1, 13, 12, 0.85) 100%),
+    linear-gradient(90deg, rgba(1, 13, 12, 0.35), transparent 40%);
+}
+
+.hero-figures {
+  position: relative;
+  aspect-ratio: 5 / 4;
+  width: min(100%, 40rem);
+  margin-inline: auto;
+}
+
+.hero-figures::after {
+  content: "";
+  position: absolute;
+  left: 4%;
+  right: 4%;
+  bottom: -2%;
+  height: 12%;
+  background: radial-gradient(ellipse at 50% 50%, rgba(1, 13, 12, 0.7), transparent 70%);
+  z-index: 0;
+}
+
+.hero-figure {
+  position: absolute;
+  bottom: 2%;
+  width: auto;
+  max-width: none;
+  filter: drop-shadow(0 1.2rem 1.4rem rgba(1, 13, 12, 0.55));
+}
+
+.hero-figure-ghost {
+  left: 0;
+  height: 56.5%;
+  z-index: 2;
+}
+
+.hero-figure-nova {
+  left: 25%;
+  height: 88%;
+  z-index: 4;
+}
+
+.hero-figure-atlas {
+  left: 29%;
+  bottom: 20%;
+  height: 81%;
+  z-index: 1;
+}
+
+.hero-figure-ryder {
+  left: 71%;
+  height: 62%;
+  z-index: 3;
+}
+
+.hero-keyart .media-tag {
+  top: var(--space-2);
+  right: var(--gutter);
+  left: auto;
+  z-index: 5;
+}
+
+.hero-cast figcaption {
+  position: relative;
+  z-index: 5;
+  margin: 0;
+  padding: var(--space-3) var(--gutter) var(--space-4);
+  background: var(--bg);
+}
+
+/* Desktop (ab 1024 px): Welt füllt die rechte Bühne bis zum Rand, Figuren stehen auf der Unterkante */
+@media (min-width: 64rem) {
+  .hero-keyart .hero-grid {
+    min-height: clamp(34rem, 40vw, 48rem);
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    padding-bottom: clamp(2rem, 5vw, 4.5rem);
+  }
+
+  .hero-cast {
+    position: static;
+    margin: 0;
+    align-self: stretch;
+  }
+
+  .hero-world {
+    left: auto;
+    width: 58%;
+    clip-path: polygon(22% 0, 100% 0, 100% 100%, 0 100%);
+  }
+
+  .hero-cast::before {
+    left: auto;
+    width: 58%;
+    clip-path: polygon(22% 0, 100% 0, 100% 100%, 0 100%);
+    transform: translateX(-10px);
+  }
+
+  .hero-world::after {
+    background:
+      linear-gradient(180deg, transparent 60%, rgba(1, 13, 12, 0.8) 100%),
+      linear-gradient(90deg, rgba(1, 13, 12, 0.45), transparent 35%);
+  }
+
+  .hero-figures {
+    position: absolute;
+    right: max(var(--gutter), calc((100% - var(--container-max)) / 2));
+    bottom: 2.25rem;
+    width: auto;
+    height: min(80%, 34vw);
+    margin: 0;
+    z-index: 2;
+  }
+
+  .hero-keyart .media-tag {
+    top: var(--space-4);
+    right: var(--space-4);
+    bottom: auto;
+    left: auto;
+  }
+
+  .hero-cast figcaption {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 50%;
+    max-width: none;
+    padding: var(--space-2) var(--space-4);
+    background: rgba(1, 13, 12, 0.82);
+    font-size: 0.8125rem;
+    text-align: right;
+  }
+}
+
+/* Ultrawide (ab 1920 px): Textspalte wie bei den anderen Bühnen, damit die Titelzeilen nicht umbrechen */
+@media (min-width: 120rem) {
+  .hero-keyart .hero-grid {
+    grid-template-columns: minmax(46rem, 50rem) minmax(0, 1fr);
+  }
+}
+
+/* Szenen-Abstände und Szenenköpfe */
+.scene {
+  padding-top: var(--space-12);
+}
+
+@media (min-width: 64rem) {
+  .scene {
+    padding-top: var(--space-18);
+  }
+}
+
+.scene-head {
+  margin-bottom: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.scene-lead {
+  font-size: clamp(1.05rem, 1.3vw, 1.18rem);
+  color: var(--text-muted);
+  margin-bottom: 0;
+}
+
+/* Linienzeichnungen (Versprechen & Entwicklungsbericht) */
+.line-art {
+  color: var(--text);
+}
+
+.blueprint-guide {
+  stroke: var(--border);
+}
+
+.blueprint-accent {
+  stroke: var(--warning);
+}
+
+.blueprint-thruster {
+  stroke: var(--primary);
+}
+
+/* Szene 2: Versprechen („Euer Spiel. Eure Regeln.“) */
+.principles-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 37.5rem) {
+  .principles-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 64rem) {
+  .principles-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-6);
+  }
+}
+
+.principle-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.principle-drawing {
+  margin-bottom: var(--space-4);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--border);
+}
+
+.principle-drawing svg {
+  display: block;
+  width: 10rem;
+  height: auto;
+}
+
+/* Szene 3: So läuft eine Runde (Sturmring schrumpft von Schritt 01 -> 02 -> 03) */
+.round-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 64rem) {
+  .round-steps {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-6);
+  }
+}
+
+.round-step {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.storm-visual {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  margin-bottom: var(--space-4);
+  padding: var(--space-3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.storm-svg {
+  display: block;
+  width: 100%;
+  max-width: 15rem;
+  height: auto;
+}
+
+/* Sturmring-Violett/Magenta ausschließlich in der Illustration (Designsystem Zeile 36) */
+.storm-guide {
+  stroke: var(--border);
+}
+
+.storm-outer {
+  stroke: #c139f1;
+  fill: rgba(73, 42, 172, 0.16);
+}
+
+.storm-edge {
+  stroke: var(--primary);
+}
+
+.storm-island {
+  fill: var(--surface);
+  stroke: var(--text-muted);
+  stroke-width: 1.5;
+}
+
+.step-num {
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 0.875rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-2);
+}
+
+/* Szene 3b: Großflächige echte Spielansichten aus dem Prototyp */
+.scene-showcase {
+  margin-top: var(--space-12);
+  padding-block: clamp(2.5rem, 5vw, 4.5rem);
+  padding-inline: var(--gutter);
+  background: var(--surface);
+  border-block: 1px solid var(--border);
+}
+
+@media (min-width: 64rem) {
+  .scene-showcase {
+    margin-top: var(--space-18);
+  }
+}
+
+.showcase-container {
+  width: min(100%, var(--container-max));
+  margin-inline: auto;
+}
+
+.showcase-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.showcase-item-lead {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  align-items: center;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  padding: var(--space-4);
+}
+
+@media (min-width: 64rem) {
+  .showcase-item-lead {
+    grid-template-columns: minmax(0, 0.72fr) minmax(0, 1.28fr);
+    padding: var(--space-6);
+    gap: var(--space-8);
+  }
+}
+
+.showcase-note {
+  font-size: 0.9375rem;
+  border-left: 3px solid var(--primary);
+  padding-left: var(--space-3);
+  color: var(--text);
+}
+
+.showcase-frame {
+  position: relative;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  overflow: hidden;
+}
+
+.showcase-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.showcase-pair {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 56.25rem) {
+  .showcase-pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.showcase-card {
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.showcase-card-body h3 {
+  margin-bottom: var(--space-2);
+}
+
+/* Ultrawide: alle drei Spielansichten nutzen den 1760-px-Bühnenraum großzügig */
+@media (min-width: 120rem) {
+  .showcase-item-lead {
+    grid-template-columns: minmax(26rem, 0.58fr) minmax(0, 1.42fr);
+  }
+}
+
+/* Szene 4: Entwicklungsbericht & geprüfter Roadmap-Kurzstand */
+.development-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 56.25rem) {
+  .development-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  }
+}
+
+.devlog-preview,
+.roadmap-preview {
+  display: flex;
+  flex-direction: column;
+}
+
+.blueprint-figure {
+  margin-block: var(--space-3) var(--space-4);
+  padding: var(--space-3);
+  background: var(--bg);
+  border: 1px solid var(--border);
+}
+
+.blueprint-svg {
+  display: block;
+  width: 100%;
+  max-width: 26rem;
+  height: auto;
+}
+
+.roadmap-mini-list {
+  list-style: none;
+  margin: var(--space-3) 0 var(--space-4);
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.roadmap-mini-item {
+  margin: 0;
+  padding: var(--space-3);
+  background: var(--bg);
+  border: 1px solid var(--border);
+}
+
+.roadmap-mini-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.roadmap-mini-meter {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-2);
+  align-items: center;
+}
+
+@media (min-width: 37.5rem) {
+  .roadmap-mini-meter {
+    grid-template-columns: minmax(8rem, 1fr) auto;
+    gap: var(--space-3);
+  }
+}
+
+.roadmap-mini-count {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+/* Szene 5: Unterstützung ohne Spielvorteil */
+.support-band {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  align-items: center;
+}
+
+@media (min-width: 64rem) {
+  .support-band {
+    grid-template-columns: minmax(0, 1.4fr) auto;
+    gap: var(--space-8);
+  }
+}
+
+.support-head-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.support-head-row .kicker {
+  margin-bottom: 0;
+}
+
+.support-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3) var(--space-6);
+}
+
+@media (max-width: 37.4375rem) {
+  .support-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .support-actions .btn {
+    width: 100%;
+  }
+}
+
+/* Szene 6: Fußzeile */
+.site-footer {
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  padding-block: var(--space-8) var(--space-6);
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: var(--space-6) var(--space-8);
+  padding-bottom: var(--space-6);
+  border-bottom: 1px solid var(--border);
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.footer-claim {
+  color: var(--text);
+  font-weight: 600;
+  margin: 0;
+}
+
+.footer-legal {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-6);
+}
+
+.footer-legal a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  font-weight: 600;
+}
+
+.footer-meta {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-6);
+  padding-top: var(--space-4);
+  font-size: 0.875rem;
+}
+
+.footer-meta p {
+  margin: 0;
+}
+
+/* Bestehende Unterseiten-Klassen im neuen Farbwelt-04-System (#685 / #686 kompatibel) */
+.intro {
+  max-width: 54rem;
+  margin-bottom: var(--space-8);
+}
+
+.intro h1 {
+  border-bottom: 3px solid var(--primary);
+  padding-bottom: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.intro > p {
+  font-size: clamp(1.05rem, 1.4vw, 1.2rem);
+}
+
+.intro > .founder-motto {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.single-panel {
+  max-width: 54rem;
+}
+
+.support-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: var(--space-4);
+  max-width: 64rem;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+  gap: var(--space-6);
+  margin-bottom: var(--space-8);
+}
+
+.card img,
+main > figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: var(--space-4);
+  border: 1px solid var(--border);
+}
+
+.amounts {
+  margin-top: var(--space-2);
+}
+
+.campaigns > p {
+  max-width: 68ch;
+}
+
+main > .panel {
+  margin-bottom: var(--space-4);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--text-muted);
+}
+
+th,
+td {
+  text-align: left;
+  padding: var(--space-2) var(--space-1);
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  color: var(--text);
+}
+
+.num {
+  text-align: right;
+  white-space: nowrap;
+}
+
+ul,
+ol {
+  color: var(--text-muted);
+  padding-left: 1.25rem;
+}
+
+li {
+  margin-bottom: var(--space-2);
+}
+
+dt {
+  color: var(--text);
+  font-weight: 700;
+  margin-top: var(--space-4);
+}
+
+dd {
+  color: var(--text-muted);
+  margin: var(--space-1) 0 0;
+}
+
+.founder-section {
+  margin-top: clamp(2rem, 5vw, 3.5rem);
+}
+
+.founder-tiers,
+.supporter-tiers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: var(--space-4);
+}
+
+.founder-tiers {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.founder-tier {
+  margin: 0;
+  color: var(--text);
+}
+
+.founder-tier h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.founder-tier .founder-price {
+  margin-block: var(--space-2) var(--space-3);
+}
+
+/* K11: Gold nur in Wortmarke und Emblem, Beträge in --text */
+.founder-price strong {
+  color: var(--text);
+  font-size: clamp(1.7rem, 3vw, 2.25rem);
+  line-height: 1.15;
+}
+
+.supporter-names {
+  overflow-wrap: anywhere;
+}
+
+.supporter-names ul {
+  margin-block: 0;
+  color: var(--text);
+}
+
+.payment-links {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.founder-faq {
+  max-width: 54rem;
+}
+
+.founder-faq dt {
+  border-top: 1px solid var(--border);
+  padding-top: var(--space-3);
+  margin-bottom: var(--space-1);
+}
+
+/* Roadmap und Entwicklungsberichte */
+.development-copy,
+.legal-document {
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+.development-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+}
+
+.development-media figcaption strong {
+  color: var(--primary);
+}
+
+.milestones {
+  --timeline-gap: var(--space-6);
+  position: relative;
+  display: grid;
+  gap: var(--space-4);
+  padding: 0 0 0 var(--timeline-gap);
+  margin: 0;
+  list-style: none;
+}
+
+.milestones::before {
+  content: "";
+  position: absolute;
+  inset-block: var(--space-8) 0;
+  inset-inline-start: 0;
+  border-inline-start: 1px solid var(--border);
+}
+
+.milestones > li {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  max-width: none;
+}
+
+.milestones > li::before {
+  content: "";
+  position: absolute;
+  inset-block-start: var(--space-8);
+  inset-inline-end: 100%;
+  width: var(--timeline-gap);
+  border-top: 1px solid var(--border);
+}
+
+.milestone {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.milestone-progress {
+  width: 100%;
+  padding-block: var(--space-3);
+  border-top: 1px solid var(--border);
+  margin-top: auto;
+}
+
+.milestone-progress p {
+  margin-bottom: var(--space-2);
+}
+
+.milestone-progress progress + p {
+  margin-top: var(--space-2);
+  margin-bottom: 0;
+  font-size: 0.875rem;
+}
+
+@media (min-width: 64rem) {
+  .milestones {
+    --timeline-gap: var(--space-12);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--timeline-gap);
+    padding-inline-start: 0;
+  }
+
+  .milestones::before {
+    inset-inline-start: 50%;
+  }
+
+  .milestones > li::before {
+    width: calc(var(--timeline-gap) / 2);
+  }
+
+  .milestones > li:nth-child(odd)::before {
+    inset-inline: 100% auto;
+  }
+}
+
+.development-next {
+  border-top: 1px solid var(--border);
+  padding-top: var(--space-6);
+}
+
+.development-next a {
+  margin-inline-end: var(--space-6);
+}
+
+.development-intro {
+  padding-block: clamp(2rem, 5vw, 4.5rem);
+  background: linear-gradient(180deg, var(--surface), var(--bg));
+  border-bottom: 1px solid var(--border);
+}
+
+.development-intro .hero-lead {
+  margin-bottom: var(--space-4);
+}
+
+.report-links {
+  margin-top: var(--space-6);
+}
+
+.report-links ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.report-links li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: var(--space-4);
+}
+
+.report-links time {
+  white-space: nowrap;
+  font-size: 0.875rem;
+}
+
+.reports {
+  padding-top: clamp(2rem, 5vw, 4.5rem);
+}
+
+.report {
+  max-width: 84rem;
+  scroll-margin-top: var(--space-4);
+}
+
+.report + .report {
+  margin-top: clamp(3rem, 6vw, 6rem);
+  padding-top: var(--space-8);
+  border-top: 1px solid var(--border);
+}
+
+.report h2,
+.report h3 {
+  max-width: 32ch;
+}
+
+.report figure {
+  margin-block: var(--space-6);
+}
+
+/* Rechtsseiten */
+.legal-document {
+  width: min(100%, 68ch);
+  padding-top: clamp(2rem, 5vw, 4.5rem);
+}
+
+.legal-document dd {
+  color: var(--text);
+  margin: var(--space-1) 0 var(--space-4);
+}
+
+.legal-details {
+  margin: var(--space-6) 0 0;
+  padding: var(--space-4);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.legal-details dt {
+  color: var(--secondary);
+  font-weight: 700;
+}
+
+.legal-details dd + dt {
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border);
+}
+
+.legal-details dd:last-child {
+  margin-bottom: 0;
+}
+
+/* Scroll-abgestimmte Bewegung (nur Zusatz, <= 24 px Weg, <= 400 ms, statischer Fallback) */
+@keyframes scene-enter {
+  from {
+    opacity: 0.88;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hero-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .btn,
+  .button,
+  .site-nav a,
+  .mobile-nav-link,
+  .menu-toggle {
+    transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+  }
+
+  .hero-art-frame,
+  .hero-figure-atlas {
+    animation: hero-float 7s ease-in-out infinite;
+  }
+
+  @supports (animation-timeline: view()) {
+    .scroll-reveal {
+      animation: scene-enter linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 24%;
+    }
+  }
+}
+
+/* Reduzierte Bewegung strikt respektieren */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  .hero-art-frame,
+  .hero-figure-atlas,
+  .scroll-reveal {
+    animation: none !important;
+    transform: none !important;
+  }
+}
+
+/* Founders Club und Community Funding (#685) */
+.hero-stage .hero-copy .notice {
+  margin-bottom: var(--space-4);
+}
+
+.hero-stage .eyebrow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.founder-terms {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+.founder-tier .btn {
+  width: 100%;
+  margin-top: var(--space-2);
+}
+
+.accordion details > p {
+  margin: 0;
+  padding: 0 var(--space-4) var(--space-4);
+  color: var(--text-muted);
+  max-width: 68ch;
+}
+
+.goal-panel {
+  max-width: 54rem;
+}
+
+.goal-meta {
+  color: var(--text-muted);
+  margin-top: var(--space-2);
+}
+
+.scene:not(.support-grid) > .panel + .panel,
+.scene > .panel + .notice {
+  margin-top: var(--space-4);
+}
+
+.campaign-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.media-missing {
+  display: grid;
+  place-items: center;
+  min-height: 8rem;
+  margin: 0 0 var(--space-4);
+  padding: var(--space-4);
+  border: 1px dashed var(--border);
+  background: var(--bg);
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.campaign-card .media-missing {
+  aspect-ratio: 16 / 9;
+}
+
+.media-missing-hero {
+  min-height: 12rem;
+  margin: 0;
+  align-content: center;
+  gap: var(--space-2);
+}
+
+.media-missing-hero p {
+  margin: 0;
+}
+
+.state-history {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.state-history li {
+  margin: 0;
+  color: var(--text);
+}
+
+.state-history li + li::before {
+  content: "→ ";
+  color: var(--primary);
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.stage-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: var(--space-4);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.stage-card {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.stage-weight,
+.stage-refs {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+.campaign-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (min-width: 64rem) {
+  .scene:not(.support-grid) > .panel + .panel {
+    margin-top: var(--space-6);
+  }
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
+  <id>tag:open-royale.invalid,2026:entwicklungsberichte</id>
+  <title>Open Royale – Entwicklungsberichte</title>
+  <updated>2026-12-14T00:00:00Z</updated>
+  <author><name>Open Royale</name></author>
+  <link rel="self" href="feed.xml"/>
+  <link href="entwicklungsberichte.html"/>
+  <entry>
+    <id>tag:open-royale.invalid,2026-12-14:2026-12-14-technischer-prototyp</id>
+    <title>Stand des technischen Prototyps</title>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <link href="entwicklungsberichte.html#2026-12-14-technischer-prototyp"/>
+    <summary>Server, Clients und Bots laufen im LAN; ein Screenshot zeigt den Client.</summary>
+  </entry>
+</feed>
