@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-18",
+  "stand": "2026-12-22",
   "quelle": "docs/requirements, docs/planning/acceptance.json",
   "meilensteine": [
     {
@@ -66,9 +66,9 @@
       ],
       "beschreibung": "Eine vollständige Karte mit eigenem Look, Klang und Effekten.",
       "anforderungen": 435,
-      "verified": 0,
-      "partial": 45,
-      "missing": 390,
+      "verified": 1,
+      "partial": 49,
+      "missing": 385,
       "fortschritt_prozent": 0,
       "abnahme": "nicht abgenommen",
       "abgenommen": false,
