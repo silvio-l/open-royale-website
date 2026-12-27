@@ -1,171 +1,68 @@
 {
-  "stand": "2026-12-22",
-  "quelle": "docs/requirements, docs/planning/acceptance.json",
+  "stand": "2026-12-27",
   "meilensteine": [
     {
       "id": "0.1.0",
       "name": "Erste Runde im Heimnetz",
-      "phasen": [
-        0,
-        1
-      ],
       "beschreibung": "Mehrere Spieler und Bots in einer gemeinsamen Runde, spielbar auf Mac, Windows und Linux.",
-      "anforderungen": 355,
-      "verified": 314,
-      "partial": 41,
-      "missing": 0,
-      "fortschritt_prozent": 88,
-      "abnahme": "abgenommen",
-      "abgenommen": true,
-      "acc_issues": [
-        54
-      ]
+      "status": "erledigt",
+      "fortschritt_prozent": 100
     },
     {
       "id": "0.2.0",
       "name": "Bewegung und Figuren",
-      "phasen": [
-        2
-      ],
       "beschreibung": "Echte Spielfiguren mit Animationen, flüssiger Bewegung und guter Kamera.",
-      "anforderungen": 114,
-      "verified": 51,
-      "partial": 62,
-      "missing": 1,
-      "fortschritt_prozent": 44,
-      "abnahme": "nicht abgenommen",
-      "abgenommen": false,
-      "acc_issues": [
-        92,
-        70
-      ]
+      "status": "erledigt",
+      "fortschritt_prozent": 100
     },
     {
       "id": "0.3.0",
       "name": "Die erste komplette Runde",
-      "phasen": [
-        3
-      ],
       "beschreibung": "Absprung über der Insel, Zone, Beute, Kampf, Bots und Sieg.",
-      "anforderungen": 375,
-      "verified": 29,
-      "partial": 59,
-      "missing": 287,
-      "fortschritt_prozent": 7,
-      "abnahme": "nicht abgenommen",
-      "abgenommen": false,
-      "acc_issues": [
-        171
-      ]
+      "status": "in_arbeit",
+      "fortschritt_prozent": 75
     },
     {
       "id": "0.4.0",
       "name": "Die erste Insel",
-      "phasen": [
-        4
-      ],
       "beschreibung": "Eine vollständige Karte mit eigenem Look, Klang und Effekten.",
-      "anforderungen": 435,
-      "verified": 1,
-      "partial": 49,
-      "missing": 385,
-      "fortschritt_prozent": 0,
-      "abnahme": "nicht abgenommen",
-      "abgenommen": false,
-      "acc_issues": [
-        260,
-        257
-      ]
+      "status": "in_arbeit",
+      "fortschritt_prozent": 7
     },
     {
       "id": "0.5.0",
       "name": "Family Royale",
-      "phasen": [
-        5
-      ],
       "beschreibung": "Teams, Spielmodi, eigene Regeln, Jugendschutz und eigene Server.",
-      "anforderungen": 176,
-      "verified": 2,
-      "partial": 44,
-      "missing": 130,
-      "fortschritt_prozent": 1,
-      "abnahme": "nicht abgenommen",
-      "abgenommen": false,
-      "acc_issues": [
-        315,
-        313
-      ]
+      "status": "geplant",
+      "fortschritt_prozent": 0
     },
     {
       "id": "0.6.0",
       "name": "Karriere",
-      "phasen": [
-        6
-      ],
       "beschreibung": "Profile, Erfahrungspunkte, Ränge, Auszeichnungen und Ranglisten.",
-      "anforderungen": 138,
-      "verified": 0,
-      "partial": 5,
-      "missing": 133,
-      "fortschritt_prozent": 0,
-      "abnahme": "nicht abgenommen",
-      "abgenommen": false,
-      "acc_issues": [
-        350
-      ]
+      "status": "geplant",
+      "fortschritt_prozent": 0
     },
     {
       "id": "1.0.0",
       "name": "Version 1.0",
-      "phasen": [
-        7
-      ],
       "beschreibung": "Das vollständige Spiel mit allem, was oben steht.",
-      "anforderungen": 223,
-      "verified": 1,
-      "partial": 84,
-      "missing": 138,
-      "fortschritt_prozent": 0,
-      "abnahme": "nicht abgenommen",
-      "abgenommen": false,
-      "acc_issues": [
-        426,
-        424,
-        419,
-        420
-      ]
+      "status": "geplant",
+      "fortschritt_prozent": 0
     },
     {
       "id": "phase-8",
       "name": "Danach",
-      "phasen": [
-        8
-      ],
-      "beschreibung": "Weitere Ideen, die wir später genauer planen.",
-      "anforderungen": 169,
-      "verified": 1,
-      "partial": 5,
-      "missing": 163,
-      "fortschritt_prozent": 0,
-      "abnahme": "keine Abnahme vorgesehen",
-      "abgenommen": false,
-      "acc_issues": []
+      "beschreibung": "Weitere Karten, Fahrzeuge und Spielmodi, dazu ein Bausystem.",
+      "status": "geplant",
+      "fortschritt_prozent": 0
     },
     {
       "id": "phase-9",
       "name": "Langfristig",
-      "phasen": [
-        9
-      ],
-      "beschreibung": "Weitere Ideen, die wir später genauer planen.",
-      "anforderungen": 66,
-      "verified": 0,
-      "partial": 0,
-      "missing": 66,
-      "fortschritt_prozent": 0,
-      "abnahme": "keine Abnahme vorgesehen",
-      "abgenommen": false,
-      "acc_issues": []
+      "beschreibung": "Eigene Karten bauen, das Spiel erweitern und Inhalte mit anderen teilen.",
+      "status": "geplant",
+      "fortschritt_prozent": 0
     }
   ]
 }

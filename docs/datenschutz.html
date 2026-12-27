@@ -4,86 +4,47 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Datenschutz bei Open Royale: keine Cookies, keine Webanalyse, keine fremden Dienste.">
   <title>Datenschutz · Open Royale</title>
   <link rel="icon" href="assets/icon.png">
   <link rel="stylesheet" href="style.css">
-  <link rel="alternate" type="application/atom+xml" title="Entwicklungsberichte" href="feed.xml">
+  <script src="site.js" defer></script>
 </head>
-<body>
+<body class="seite seite-datenschutz">
   <a class="skip" href="#inhalt">Zum Inhalt</a>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="brand-mark wordmark" href="index.html">
-        <img class="brand-logo" src="assets/logo.png" width="480" height="320" alt="Open Royale – Startseite">
-      </a>
-      <nav class="site-nav" aria-label="Hauptnavigation">
-        <a href="index.html">Start</a>
-        <a href="unterstuetzen.html">Unterstützen</a>
-        <a href="community-funding.html">Community Funding</a>
+  <header class="kopf">
+    <a class="kopf-marke" href="index.html" aria-label="Open Royale – Startseite">
+      <img class="kopf-logo" src="assets/logo.png" width="480" height="320" alt="">
+      <span class="kopf-zeichen"><img src="assets/marke/zeppelin.webp" width="360" height="109" alt=""><span>Open Royale</span></span>
+    </a>
+    <nav class="kopf-nav" aria-label="Hauptnavigation">
+      <a href="das-spiel.html">Das Spiel</a>
+        <a href="hilfe.html">Hilfe</a>
         <a href="roadmap.html">Roadmap</a>
-        <a href="entwicklungsberichte.html">Entwicklungsberichte</a>
-      </nav>
-      <details class="mobile-menu">
-        <summary class="menu-toggle">
-          <span class="menu-toggle-closed">
-            <svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
-              <line x1="3" y1="5" x2="17" y2="5"/>
-              <line x1="3" y1="10" x2="17" y2="10"/>
-              <line x1="3" y1="15" x2="17" y2="15"/>
-            </svg>
-            <span>Menü</span>
-          </span>
-          <span class="menu-toggle-open">
-            <svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false">
-              <line x1="4" y1="4" x2="16" y2="16"/>
-              <line x1="16" y1="4" x2="4" y2="16"/>
-            </svg>
-            <span>Schließen</span>
-          </span>
-        </summary>
-        <div class="mobile-menu-panel">
-          <div class="mobile-menu-inner">
-            <p class="mobile-menu-heading">Menü</p>
-            <nav class="mobile-nav" aria-label="Hauptnavigation Mobil">
-              <ul class="mobile-nav-list">
-                <li><a class="mobile-nav-link" href="index.html"><span>Start</span><span class="mobile-nav-arrow" aria-hidden="true">→</span></a></li>
-              <li><a class="mobile-nav-link" href="unterstuetzen.html"><span>Unterstützen</span><span class="mobile-nav-arrow" aria-hidden="true">→</span></a></li>
-              <li><a class="mobile-nav-link" href="community-funding.html"><span>Community Funding</span><span class="mobile-nav-arrow" aria-hidden="true">→</span></a></li>
-              <li><a class="mobile-nav-link" href="roadmap.html"><span>Roadmap</span><span class="mobile-nav-arrow" aria-hidden="true">→</span></a></li>
-              <li><a class="mobile-nav-link" href="entwicklungsberichte.html"><span>Entwicklungsberichte</span><span class="mobile-nav-arrow" aria-hidden="true">→</span></a></li>
-              </ul>
-            </nav>
-            <div class="mobile-menu-sketch">
-              <p class="mobile-menu-claim">Kostenlos. Ohne Konto.<br>Euer Spiel. Euer Server.</p>
-              <svg class="line-art mobile-airship-svg" viewBox="0 0 320 110" width="320" height="110" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false">
-                <path d="M24 52 C56 20, 138 16, 224 24 L294 42 L306 52 L294 62 L224 80 C138 88, 56 84, 24 52 Z"/>
-                <line x1="82" y1="23" x2="82" y2="81"/>
-                <line x1="126" y1="20" x2="126" y2="84"/>
-                <line x1="170" y1="21" x2="170" y2="83"/>
-                <line x1="212" y1="24" x2="212" y2="80"/>
-                <polygon points="260,34 294,14 304,14 286,40"/>
-                <polygon points="260,70 294,90 304,90 286,64"/>
-                <polygon points="114,83 192,83 184,97 122,97"/>
-                <rect class="blueprint-accent" x="132" y="87" width="8" height="5"/>
-                <rect class="blueprint-accent" x="145" y="87" width="8" height="5"/>
-                <rect class="blueprint-accent" x="158" y="87" width="8" height="5"/>
-                <rect class="blueprint-thruster" x="92" y="81" width="14" height="6"/>
-                <rect class="blueprint-thruster" x="202" y="81" width="14" height="6"/>
-              </svg>
-            </div>
-            <div class="mobile-menu-foot">
-              <nav class="mobile-legal" aria-label="Rechtliches Mobil">
-                <a href="impressum.html">Impressum</a>
-                <a href="datenschutz.html">Datenschutz</a>
-              </nav>
-              <p class="mobile-license">Code MIT · Eigene Assets CC0 · Ohne Tracking</p>
-            </div>
-          </div>
-        </div>
-      </details>
-    </div>
+        <a href="open-source.html">Open Source</a>
+        <a href="https://app.votepit.com/silvio-und-maik/open-royale">Mitreden</a>
+        <a href="unterstuetzen.html">Unterstützen</a>
+    </nav>
+    <details class="mobile-menu">
+      <summary class="menue-knopf"><span class="menue-zu">Menü</span><span class="menue-auf">Schließen</span></summary>
+      <div class="menue-flaeche">
+        <nav aria-label="Hauptnavigation Mobil">
+          <ul class="menue-liste">
+            <li><a href="index.html">Start</a></li>
+              <li><a href="das-spiel.html">Das Spiel</a></li>
+              <li><a href="hilfe.html">Hilfe</a></li>
+              <li><a href="roadmap.html">Roadmap</a></li>
+              <li><a href="open-source.html">Open Source</a></li>
+              <li><a href="community-funding.html">Community Funding</a></li>
+              <li><a href="unterstuetzen.html">Unterstützen</a></li>
+            <li><a href="https://app.votepit.com/silvio-und-maik/open-royale">Mitreden</a></li>
+          </ul>
+        </nav>
+        <p class="menue-recht"><a href="impressum.html">Impressum</a> <a href="datenschutz.html">Datenschutz</a></p>
+      </div>
+    </details>
   </header>
-  <main id="inhalt" class="site-main">
+  <main id="inhalt" tabindex="-1">
     <section class="legal-document">
   <h1>Datenschutz</h1>
   <p>Diese Webseite setzt keine Cookies, nutzt keine Webanalyse und lädt keine externen Ressourcen wie Schriften, Skripte oder Videos. Alle Dateien kommen vom Hosting-Anbieter, der unten genannt ist.</p>
@@ -98,6 +59,8 @@
   <p>Die Seite wird über GitHub Pages ausgeliefert, einen Dienst der GitHub Inc. (88 Colin P. Kelly Jr. St., San Francisco, CA 94107, USA), einer Tochter der Microsoft Corporation. Beim Aufruf verarbeitet GitHub technisch notwendige Daten: IP-Adresse, Zeitpunkt des Zugriffs, aufgerufene Adresse, Referrer sowie Browsertyp und -version. Das dient der Auslieferung und der Sicherheit der Seite. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren, erreichbaren Projektseite). Die Übermittlung in die USA ist durch Standardvertragsklauseln nach Art. 46 Abs. 2 lit. c DSGVO abgesichert. Wie lange GitHub die Protokolle speichert, regelt die Datenschutzerklärung von GitHub.</p>
   <h2>Kontaktaufnahme</h2>
   <p>Schreibt ihr uns eine E-Mail, verarbeiten wir eure Angaben nur, um die Anfrage zu beantworten (Art. 6 Abs. 1 lit. b oder f DSGVO), und löschen sie, sobald sie erledigt ist und keine Aufbewahrungspflicht besteht.</p>
+  <h2>Ideen-Board</h2>
+  <p>Vorschläge und Abstimmungen laufen über unser Board beim Dienst VotePit (app.votepit.com). Diese Webseite verlinkt nur dorthin. Erst wenn ihr den Link anklickt, ruft euer Browser VotePit auf. Dort gilt die Datenschutzerklärung von VotePit.</p>
   <h2>Zahlungen</h2>
   <p>Auf dieser Seite sind derzeit keine Zahlungswege freigeschaltet. Bevor sich das ändert, ergänzen wir diesen Abschnitt.</p>
   <h2>Eure Rechte</h2>
@@ -106,25 +69,46 @@
 </section>
 
   </main>
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <div class="footer-brand">
-        <a class="brand-mark wordmark" href="index.html">
-          <img class="brand-logo footer-logo" src="assets/logo.png" width="480" height="320" alt="Open Royale – Startseite">
-        </a>
-        <p class="footer-claim">Frei spielen. Gemeinsam gestalten.</p>
-      </div>
-      <nav class="footer-legal" aria-label="Rechtliches">
+  <footer class="fuss sturm">
+    <div class="fuss-fahrt fahrt" aria-hidden="true"><img src="assets/fahrzeuge/roam.webp" width="1100" height="861" loading="lazy" alt=""></div>
+    <p class="fuss-ruf">Frei spielen. Gemeinsam gestalten.</p>
+    <div class="fuss-reihe">
+      <a class="fuss-marke" href="index.html"><img src="assets/logo.png" width="480" height="320" loading="lazy" alt="Open Royale – Startseite"></a>
+      <nav class="fuss-nav fuss-seiten" aria-label="Alle Seiten">
+        <a href="index.html">Start</a>
+        <a href="das-spiel.html">Das Spiel</a>
+        <a href="hilfe.html">Hilfe</a>
+        <a href="roadmap.html">Roadmap</a>
+        <a href="open-source.html">Open Source</a>
+        <a href="community-funding.html">Community Funding</a>
+        <a href="unterstuetzen.html">Unterstützen</a>
+        <a href="https://app.votepit.com/silvio-und-maik/open-royale">Ideen und Abstimmung</a>
+      </nav>
+      <nav class="fuss-nav" aria-label="Rechtliches">
+        <a href="hilfe.html#eltern">Für Eltern: Alter und Inhalte</a>
         <a href="impressum.html">Impressum</a>
         <a href="datenschutz.html" aria-current="page">Datenschutz</a>
-        <a href="assets/fonts/LICENSE-space-grotesk.txt">Schriftlizenz (OFL-1.1)</a>
-        <a href="feed.xml">Atom-Feed</a>
+        <a href="assets/fonts/LICENSE-barlow-condensed.txt">Schriftlizenz Barlow</a>
+        <a href="assets/fonts/LICENSE-fira-sans.txt">Schriftlizenz Fira Sans</a>
+        <a href="https://github.com/silvio-l/open-royale-website">Website auf GitHub</a>
       </nav>
-    </div>
-    <div class="wrap footer-meta">
-      <p>Ohne Konto · Ohne Tracking · Ohne Pop-ups</p>
-      <p>Code MIT · Eigene Assets CC0</p>
+      <p class="fuss-notiz">Ab 12 Jahren (Einstufung durch den Anbieter)<br>Ohne Konto · Ohne Tracking · Ohne Pop-ups<br>Code MIT · Eigene Assets CC0</p>
     </div>
   </footer>
+  <details class="kontakt">
+    <summary class="kontakt-knopf"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.2 3.6c-.5.4-1.3.1-1.3-.6V16A2.5 2.5 0 0 1 4 13.5z"/><path d="M8.5 8h7M8.5 11.3h4.5"/></svg><span class="kontakt-wort">Kontakt</span></summary>
+    <section class="kontakt-tafel" aria-labelledby="kontakt-titel">
+      <h2 id="kontakt-titel">Hallo da unten</h2>
+      <p>Deine Nachricht landet bei Silvio und Maik. Wir bauen das Spiel und lesen selbst.</p>
+      <div class="suche suche-klein"></div>
+      <ul>
+        <li><a href="hilfe.html">In der Hilfe nachsehen</a></li>
+        <li><a href="https://app.votepit.com/silvio-und-maik/open-royale">Idee vorschlagen oder abstimmen</a></li>
+        <li><a href="mailto:kontakt@silvio-und-maik.de?subject=Open%20Royale%20Fehler">Fehler melden</a></li>
+        <li><a href="mailto:kontakt@silvio-und-maik.de?subject=Open%20Royale">Etwas anderes</a></li>
+      </ul>
+      <p class="kontakt-klein">Fehler und alles andere per E-Mail: kontakt@silvio-und-maik.de</p>
+    </section>
+  </details>
 </body>
 </html>
