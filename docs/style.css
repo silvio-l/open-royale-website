@@ -535,6 +535,8 @@ th, td { padding: 0.8rem 1rem 0.8rem 0; text-align: left; border-bottom: 1px sol
 .schritte li { counter-increment: schritt; position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: baseline; gap: 0.5rem 3vw; padding: clamp(1.3rem, 2.2vw, 2.6rem) 0 clamp(1.3rem, 2.2vw, 2.6rem) clamp(4.5rem, 11vw, 16rem); border-top: 3px solid var(--ink); }
 .schritte li::before { content: counter(schritt); position: absolute; left: 0; top: 0.16em; font-family: var(--titel); font-weight: 900; font-style: italic; font-size: clamp(4rem, 8.4vw, 13rem); line-height: 0.8; color: var(--primary); }
 .schritte li:nth-child(odd)::before { left: clamp(0rem, 2.5vw, 4rem); }
+.gross + .schritte { margin-top: 2.5rem; }
+.sturm .schritte li { border-color: currentColor; }
 .schritte h3 { font-weight: 900; font-style: italic; text-transform: uppercase; font-size: clamp(2.2rem, 1.4rem + 2.4vw, 6rem); }
 .tasten { max-width: 84rem; margin-bottom: 2rem; }
 .tasten thead th { font-family: var(--titel); font-size: 1.4rem; border-bottom: 3px solid var(--cream); }
