@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-27",
+  "stand": "2026-12-28",
   "meilensteine": [
     {
       "id": "0.1.0",
@@ -27,7 +27,7 @@
       "name": "Die erste Insel",
       "beschreibung": "Eine vollständige Karte mit eigenem Look, Klang und Effekten.",
       "status": "in_arbeit",
-      "fortschritt_prozent": 7
+      "fortschritt_prozent": 8
     },
     {
       "id": "0.5.0",
