@@ -20,7 +20,7 @@
       "name": "Die erste komplette Runde",
       "beschreibung": "Absprung über der Insel, Zone, Beute, Kampf, Bots und Sieg.",
       "status": "in_arbeit",
-      "fortschritt_prozent": 75
+      "fortschritt_prozent": 76
     },
     {
       "id": "0.4.0",
@@ -32,7 +32,7 @@
     {
       "id": "0.5.0",
       "name": "Family Royale",
-      "beschreibung": "Teams, Spielmodi, eigene Regeln, Jugendschutz und eigene Server.",
+      "beschreibung": "Teams, Spielarten, eigene Regeln und eigene Server gibt es schon. Jetzt machen wir sie rund.",
       "status": "geplant",
       "fortschritt_prozent": 0
     },
@@ -53,7 +53,7 @@
     {
       "id": "phase-8",
       "name": "Danach",
-      "beschreibung": "Weitere Karten, Fahrzeuge und Spielmodi, dazu ein Bausystem.",
+      "beschreibung": "Mehr Karten, mehr Fahrzeuge, mehr Spielarten und mehr zum Bauen.",
       "status": "geplant",
       "fortschritt_prozent": 0
     },

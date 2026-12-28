@@ -213,7 +213,7 @@ progress::-moz-progress-bar { background: var(--primary); }
 .truppe-atlas { order: -1; width: 43.5%; margin-right: -12%; }
 .truppe-ryder { width: 23.5%; margin-right: -6%; position: relative; }
 .truppe-ghost { width: 21.7%; margin-right: -7%; }
-.truppe-tropa { width: 23%; position: relative; }
+.truppe-tropa { width: 19%; position: relative; }
 .truppe-nova { width: 19.1%; position: relative; margin-right: -6.5%; }
 .bewegt .truppe img { transform: translateY(calc((1 - min(1, var(--p, 1) * 2)) * 45%)); }
 .bewegt .truppe .truppe-ghost, .bewegt .truppe .truppe-atlas { transform: translateY(calc((1 - min(1, var(--p, 1) * 2)) * 80%)); }
@@ -255,7 +255,7 @@ progress::-moz-progress-bar { background: var(--primary); }
 .mitreden .btn-primary:hover::before { background: var(--ink); border-color: var(--ink); }
 .mitreden-bild { display: flex; justify-content: center; align-items: flex-end; }
 .mitreden-bild img { flex: none; height: auto; }
-.mitreden-ryder { width: 48%; position: relative; }
+.mitreden-tropa { width: 40%; position: relative; }
 .mitreden-nova { width: 40%; margin-left: -4%; }
 .bewegt .mitreden-bild img { transform: translateY(calc((0.5 - var(--p, 0.5)) * 22%)); }
 .bewegt .mitreden-bild .mitreden-nova { transform: translateY(calc((0.5 - var(--p, 0.5)) * 44%)); }
@@ -479,13 +479,14 @@ th, td { padding: 0.8rem 1rem 0.8rem 0; text-align: left; border-bottom: 1px sol
 .kaputt-reihe h3 { margin-top: 0.8rem; border-top: 4px solid var(--ink); padding-top: 0.7rem; }
 .bruch { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: end; gap: 2vw; }
 .bewegt .kaputt { height: 320vh; }
-.bewegt .kaputt-buehne { position: sticky; top: 0; height: 100vh; height: 100svh; padding-block: calc(var(--leiste) + 7vh) 4vh; align-content: space-between; gap: 1rem; }
+.bewegt .kaputt-buehne { position: sticky; top: 0; height: 100vh; height: 100svh; padding-block: calc(var(--leiste) + 6vh) 3vh; align-content: space-between; gap: 1rem; }
 .bewegt .kaputt-buehne .riesig { font-size: clamp(2.7rem, min(7vw, 13vh), 12rem); }
+.bewegt .kaputt-buehne .gross { max-width: 60rem; }
 .bewegt .kaputt-reihe { grid-template-columns: 1.5fr 1fr 0.8fr; align-items: end; gap: 0; }
 .bewegt .kaputt-reihe li { --d: clamp(0, (var(--p, 0) - var(--ab, 0.08)) * 3.4, 2); }
 .bewegt .kaputt-reihe li:nth-child(2) { --ab: 0.2; }
 .bewegt .kaputt-reihe li:nth-child(3) { --ab: 0.32; }
-.bewegt .bruch { position: relative; display: block; height: min(42vh, 30vw); margin-right: 3vw; }
+.bewegt .bruch { position: relative; display: block; height: min(32vh, 30vw); margin-right: 3vw; }
 .bewegt .bruch img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%; }
 .bewegt .bruch img:nth-child(1) { opacity: clamp(0, (0.75 - var(--d)) * 12, 1); transform: rotate(calc(min(var(--d), 0.75) * -2deg)); }
 .bewegt .bruch img:nth-child(2) { opacity: calc(clamp(0, (var(--d) - 0.65) * 12, 1) * clamp(0, (1.6 - var(--d)) * 12, 1)); }
@@ -494,6 +495,7 @@ th, td { padding: 0.8rem 1rem 0.8rem 0; text-align: left; border-bottom: 1px sol
 /* ---------- Fahrzeuge auf „Das Spiel“ ---------- */
 .fahrwerk { padding-bottom: var(--luft); overflow: clip; }
 .fahrwerk-bild .balken { position: absolute; left: var(--rand); bottom: 9%; }
+.fahrwerk > .gross { margin: clamp(1.4rem, 3vw, 3rem) var(--rand) 0; }
 .fahrwerk-liste { display: grid; grid-template-columns: 1.35fr 1.2fr 0.8fr 0.95fr; align-items: end; margin: clamp(2rem, 5vw, 6rem) var(--rand) 0; }
 .fahrwerk-liste li { display: grid; grid-template-rows: auto auto 4.6rem; padding-right: 2vw; }
 .fahrwerk-liste img { width: 100%; }
@@ -542,8 +544,8 @@ th, td { padding: 0.8rem 1rem 0.8rem 0; text-align: left; border-bottom: 1px sol
 .anzeige-bild { position: relative; }
 .anzeige-bild img { width: 100%; }
 .punkt { position: absolute; transform: translate(-50%, -50%); display: grid; place-items: center; width: 2.1rem; height: 2.1rem; background: var(--gold); color: var(--ink); border: 3px solid var(--ink); font-family: var(--titel); font-weight: 900; font-size: 1.3rem; line-height: 1; }
-.punkt-1 { left: 16.5%; top: 3%; } .punkt-2 { left: 16.5%; top: 34.5%; } .punkt-3 { left: 61%; top: 11.5%; } .punkt-4 { left: 69%; top: 27%; }
-.punkt-5 { left: 96%; top: 9%; } .punkt-6 { left: 20.5%; top: 92.5%; } .punkt-7 { left: 82%; top: 51.5%; } .punkt-8 { left: 61%; top: 54.5%; }
+.punkt-1 { left: 16.5%; top: 3%; } .punkt-2 { left: 16.5%; top: 34.5%; } .punkt-3 { left: 61%; top: 11.5%; } .punkt-4 { left: 87%; top: 11.8%; }
+.punkt-5 { left: 96%; top: 9%; } .punkt-6 { left: 20.5%; top: 92.5%; } .punkt-7 { left: 82%; top: 45%; } .punkt-8 { left: 61.3%; top: 61.5%; } .punkt-9 { left: 82%; top: 75.5%; }
 .anzeige-liste { counter-reset: punkt; display: grid; gap: 0.9rem; }
 .anzeige-liste li { counter-increment: punkt; position: relative; padding-left: 3rem; }
 .anzeige-liste li::before { content: counter(punkt); position: absolute; left: 0; top: 0.1rem; display: grid; place-items: center; width: 2.1rem; height: 2.1rem; background: var(--gold); border: 3px solid var(--ink); font-family: var(--titel); font-weight: 900; font-size: 1.3rem; line-height: 1; }
@@ -643,7 +645,7 @@ th, td { padding: 0.8rem 1rem 0.8rem 0; text-align: left; border-bottom: 1px sol
 
   .mitreden { grid-template-columns: 1fr; }
   .mitreden-bild { margin-top: 1rem; }
-  .mitreden-ryder { width: 50%; }
+  .mitreden-tropa { width: 41%; }
   .mitreden-nova { width: 42%; }
   .mitreden-ideen { margin-top: 0; }
   .offen-bild, .bewegt .offen-bild { height: 60vh; height: 60svh; position: relative; }
@@ -666,7 +668,8 @@ th, td { padding: 0.8rem 1rem 0.8rem 0; text-align: left; border-bottom: 1px sol
   .campaign-card:has(.umriss), .campaign-card:nth-child(even):has(.umriss), .campaign-stand { grid-template-columns: minmax(0, 1fr); }
   .campaign-card .umriss, .campaign-card:nth-child(even) .umriss { order: -1; }
   .hero-grid > .umriss { margin: 0 0 2rem; }
-  .ausblick .auftritt-bild img { object-position: 82% 50%; }
+  .auftritt-bild img { object-position: 67% 50%; }
+  .ausblick .auftritt-bild img { object-position: 69% 50%; }
   .ausblick-tafel { width: 100%; padding: 3.4rem var(--rand) 2rem; clip-path: polygon(0 1.8rem, 100% 0, 100% 100%, 0 100%); }
   .fuss-fahrt { position: static; width: min(70vw, 26rem); margin: -1rem 0 1.5rem auto; }
   .founder-tiers { grid-template-columns: 1fr 1fr; }
@@ -677,8 +680,9 @@ th, td { padding: 0.8rem 1rem 0.8rem 0; text-align: left; border-bottom: 1px sol
 
   .auftritt-text { padding-top: 6.6rem; }
   .auftritt h1 { font-size: min(18vw, 15vh); }
-  .auftritt-hilfe .auftritt-bild img { object-position: 57% 50%; }
+  .auftritt-hilfe .auftritt-bild img[src*="hilfe"] { object-position: 84% 50%; }
   .auftritt-bild { bottom: 24%; }
+  .auftritt-hilfe .auftritt-bild:has(img[src*="hilfe"]) { bottom: 35%; }
   .auftritt-tafel, .auftritt-hilfe .auftritt-tafel { width: 100%; padding: 3rem var(--rand) 1.6rem; clip-path: polygon(0 1.8rem, 100% 0, 100% 100%, 0 100%); }
   .umkleide-kopf { grid-template-columns: 1fr; }
   .kabine { grid-template-columns: 1fr; min-height: 0; padding-bottom: calc(var(--schnitt) + 2rem); }
@@ -687,7 +691,7 @@ th, td { padding: 0.8rem 1rem 0.8rem 0; text-align: left; border-bottom: 1px sol
   .kabine h3 { font-size: 27vw; }
   .kabine-looks { flex-wrap: nowrap; gap: 0.5rem; }
   .kabine-looks li { flex: 1 1 0; min-width: 0; }
-  .look { width: 100%; font-size: 0.9rem; overflow-wrap: anywhere; }
+  .look { width: 100%; font-size: min(0.9rem, 3vw); }
   .geraet-bild, .fahrwerk-bild, .morgen-bild { height: 74vw; }
   .geraet-liste li, .geraet-liste li:nth-child(n) { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); margin-left: 0; gap: 1.4rem; }
   .geraet-liste li:nth-child(2) img { order: 1; }
