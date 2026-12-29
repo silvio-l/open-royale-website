@@ -86,13 +86,40 @@
   <h2 class="riesig" id="zusammen-titel">Zusammen <em>spielen</em></h2>
   <p class="gross">Dafür müsst ihr nicht im selben Haus sein.</p>
   <dl class="regeln-liste">
-    <div><dt>Im selben WLAN</dt><dd>Einer eröffnet die Runde, die anderen finden sie unter <strong>Beitreten</strong>. Fragt Windows nach dem Netzwerk, erlaubt ein Erwachsener <strong>Private Netzwerke</strong>.</dd></div>
-    <div><dt>Mit Einladung</dt><dd>Kopier die Einladung, die du bekommen hast. Klick im Spiel auf <strong>Beitreten</strong> und füg sie unten mit <strong>Strg</strong> und <strong>V</strong> ein.</dd></div>
-    <div><dt>Auf dem Familienserver</dt><dd>Steht der Server bei euch zu Hause, klick ihn unter <strong>Beitreten</strong> an. Dein Bildschirm zeigt eine Zahl. Zeig sie dem Erwachsenen, der sich um den Server kümmert, er lässt dich hinein. Bist du woanders, brauchst du vorher einen Code von ihm. Danach reicht immer ein Klick auf <strong>Familienserver</strong>.</dd></div>
+    <div><dt>Im selben WLAN</dt><dd>Einer <a href="#eroeffnen">eröffnet die Runde</a>, die anderen finden sie unter <strong>Mitspielen</strong>. Fragt Windows nach dem Netzwerk, erlaubt ein Erwachsener <strong>Private Netzwerke</strong>.</dd></div>
+    <div><dt>Mit Einladung</dt><dd>Kopier die Einladung, die du bekommen hast. Klick im Spiel auf <strong>Mitspielen</strong>, füg sie unten mit <strong>Strg</strong> und <strong>V</strong> ein und drück <strong>Beitreten</strong>.</dd></div>
+    <div><dt>Auf dem Familienserver</dt><dd>Steht der Server bei euch zu Hause, klick ihn unter <strong>Mitspielen</strong> an. Dein Bildschirm zeigt eine Zahl. Zeig sie dem Erwachsenen, der sich um den Server kümmert, er lässt dich hinein. Bist du woanders, brauchst du vorher einen Code von ihm. Danach reicht immer ein Klick auf <strong>Familienserver</strong>.</dd></div>
   </dl>
 </section>
 
-<section class="hilfe-teil himmel" id="sagen" aria-labelledby="sagen-titel">
+<section class="hilfe-teil himmel" id="eroeffnen" aria-labelledby="eroeffnen-titel">
+  <h2 class="riesig" id="eroeffnen-titel">Mach deine <em>eigene Runde</em></h2>
+  <p class="gross">Du brauchst nur das Spiel. Die Runde läuft auf deinem Rechner, und du bestimmst, wer mitmacht.</p>
+  <ol class="schritte" role="list">
+    <li><h3>Erstellen</h3><p>Klick im Menü auf <strong>Spiel erstellen</strong>. Gib ihr bei <strong>Servername</strong> einen Namen, aber nicht deinen echten. Dann such dir aus, wie ihr spielt und wie viele Bots dabei sind.</p></li>
+    <li><h3>Wer darf rein?</h3><p>Seid ihr im selben WLAN, nimm bei <strong>Wer findet den Server?</strong> die Auswahl <strong>Heimnetz: alle sehen ihn</strong>. Dann reicht den anderen ein Klick. Soll nicht jeder im WLAN hereinkommen, nimm <strong>Heimnetz: nur mit Einladung</strong>.</p></li>
+    <li><h3>Einladen</h3><p>Klick auf <strong>Erstellen und mitspielen</strong>. Fragt Windows nach dem Netzwerk, erlaubt ein Erwachsener <strong>Private Netzwerke</strong>. In der Lobby, dem Warteraum vor der Runde, findest du unter <strong>Einladen und verwalten</strong> einen Link und einen Code für deine Freunde.</p></li>
+    <li><h3>Aufhören</h3><p>Lass deinen Rechner an, solange die anderen spielen. Willst du aufhören, geh zurück ins Menü und klick auf <strong>Spiel beenden</strong>. Dann fragt dich das Spiel, ob die Runde weiterlaufen soll. Schließt du mitten im Spiel nur das Fenster, läuft sie ohne dich weiter.</p></li>
+  </ol>
+  <div class="fragen">
+    <details class="frage" id="von-weit-weg">
+      <summary><h3>Meine Freunde wohnen woanders. Geht das auch?</h3></summary>
+      <p>Ja, aber dafür muss ein Erwachsener einmal den Router einstellen. Wähl beim Erstellen <strong>Internet: nur mit Einladung</strong> und trag eure Internetadresse ein. Sie steht auf der Seite eures Routers, oft unter <strong>Internet</strong> oder <strong>Online-Monitor</strong>.</p>
+      <p>Im Router richtet ihr dann eine Portfreigabe ein: <strong>UDP</strong>, meistens Port <strong>7777</strong>, auf den Rechner, auf dem die Runde läuft. Den genauen Port zeigt die Lobby unter <strong>Einladen und verwalten</strong>. Dort steht auch, ob es geklappt hat. Gebt nur diesen einen Port frei, und löscht die Freigabe wieder, wenn ihr sie nicht mehr braucht.</p>
+    </details>
+    <details class="frage" id="geteilte-adresse">
+      <summary><h3>Alles eingestellt, und trotzdem kommt niemand herein?</h3></summary>
+      <p>Schaut zuerst, ob Windows das Spiel im Netzwerk durchlässt. Manche Router lassen sich von zu Hause aus nicht prüfen. Lasst es einen Freund ausprobieren. Klappt es auch bei ihm nicht, teilt ihr euch die Internetadresse vielleicht mit anderen Kunden eures Anbieters. Fragt dort nach einer eigenen IPv4-Adresse.</p>
+    </details>
+    <details class="frage" id="einladung-sicher">
+      <summary><h3>Können auch Fremde hereinkommen?</h3></summary>
+      <p>Mit <strong>nur mit Einladung</strong> kommt nur herein, wer deinen Link oder Code hat. Schick ihn deshalb nur Leuten, die du kennst. Ist er doch bei jemand anderem gelandet, klick auf <strong>Neuer Code</strong>. Dann gilt die alte Einladung nicht mehr.</p>
+      <p>Bei <strong>Heimnetz: alle sehen ihn</strong> kann jeder in eurem WLAN mitspielen, aber niemand aus dem Internet. <strong>Internet: öffentlich, mit Passwort</strong> nehmt nur zusammen mit einem Erwachsenen.</p>
+    </details>
+  </div>
+</section>
+
+<section class="hilfe-teil sturm" id="sagen" aria-labelledby="sagen-titel">
   <h2 class="riesig" id="sagen-titel">Und, <em>wie war’s?</em></h2>
   <p class="gross">Drück im Spiel <strong>F8</strong> und sag uns, was dir gefällt und was nicht. <a href="hilfe.html#meinung">So geht das</a>.</p>
 </section>

@@ -536,6 +536,7 @@ th, td { padding: 0.8rem 1rem 0.8rem 0; text-align: left; border-bottom: 1px sol
 .schritte li::before { content: counter(schritt); position: absolute; left: 0; top: 0.16em; font-family: var(--titel); font-weight: 900; font-style: italic; font-size: clamp(4rem, 8.4vw, 13rem); line-height: 0.8; color: var(--primary); }
 .schritte li:nth-child(odd)::before { left: clamp(0rem, 2.5vw, 4rem); }
 .gross + .schritte { margin-top: 2.5rem; }
+.schritte + .fragen { margin-top: 3rem; }
 .sturm .schritte li { border-color: currentColor; }
 .schritte h3 { font-weight: 900; font-style: italic; text-transform: uppercase; font-size: clamp(2.2rem, 1.4rem + 2.4vw, 6rem); }
 .warnung { counter-reset: schritt; display: grid; gap: 2rem; margin-top: 2.5rem; max-width: 70rem; padding: 0; list-style: none; }
