@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-28",
+  "stand": "2026-12-29",
   "meilensteine": [
     {
       "id": "0.1.0",
@@ -20,21 +20,21 @@
       "name": "Die erste komplette Runde",
       "beschreibung": "Absprung über der Insel, Zone, Beute, Kampf, Bots und Sieg.",
       "status": "in_arbeit",
-      "fortschritt_prozent": 76
+      "fortschritt_prozent": 83
     },
     {
       "id": "0.4.0",
       "name": "Die erste Insel",
       "beschreibung": "Eine vollständige Karte mit eigenem Look, Klang und Effekten.",
       "status": "in_arbeit",
-      "fortschritt_prozent": 8
+      "fortschritt_prozent": 11
     },
     {
       "id": "0.5.0",
       "name": "Family Royale",
       "beschreibung": "Teams, Spielarten, eigene Regeln und eigene Server gibt es schon. Jetzt machen wir sie rund.",
-      "status": "geplant",
-      "fortschritt_prozent": 0
+      "status": "in_arbeit",
+      "fortschritt_prozent": 12
     },
     {
       "id": "0.6.0",
@@ -47,15 +47,15 @@
       "id": "1.0.0",
       "name": "Version 1.0",
       "beschreibung": "Das vollständige Spiel mit allem, was oben steht.",
-      "status": "geplant",
-      "fortschritt_prozent": 0
+      "status": "in_arbeit",
+      "fortschritt_prozent": 5
     },
     {
       "id": "phase-8",
       "name": "Danach",
       "beschreibung": "Mehr Karten, mehr Fahrzeuge, mehr Spielarten und mehr zum Bauen.",
-      "status": "geplant",
-      "fortschritt_prozent": 0
+      "status": "in_arbeit",
+      "fortschritt_prozent": 9
     },
     {
       "id": "phase-9",

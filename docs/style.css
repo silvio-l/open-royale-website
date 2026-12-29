@@ -538,6 +538,10 @@ th, td { padding: 0.8rem 1rem 0.8rem 0; text-align: left; border-bottom: 1px sol
 .gross + .schritte { margin-top: 2.5rem; }
 .sturm .schritte li { border-color: currentColor; }
 .schritte h3 { font-weight: 900; font-style: italic; text-transform: uppercase; font-size: clamp(2.2rem, 1.4rem + 2.4vw, 6rem); }
+.warnung { counter-reset: schritt; display: grid; gap: 2rem; margin-top: 2.5rem; max-width: 70rem; padding: 0; list-style: none; }
+.warnung li { display: grid; grid-template-columns: minmax(0, 30rem) minmax(0, 1fr); gap: 1rem 3vw; align-items: center; }
+.warnung img { width: auto; max-width: 100%; height: auto; border: 3px solid var(--ink); }
+.warnung p { grid-column: 2; font-size: 1.25rem; }
 .tasten { max-width: 84rem; margin-bottom: 2rem; }
 .tasten thead th { font-family: var(--titel); font-size: 1.4rem; border-bottom: 3px solid var(--cream); }
 .tasten td { padding-block: 0.65rem; font-size: 1.1rem; }
@@ -711,7 +715,8 @@ th, td { padding: 0.8rem 1rem 0.8rem 0; text-align: left; border-bottom: 1px sol
   .drohnen li:nth-child(2) { margin-left: 22%; }
   .drohnen h3 { font-size: 12vw; }
   .vorhaben > div { grid-template-columns: 1fr; }
-  .schritte li { grid-template-columns: 1fr; }
+  .schritte li, .warnung li { grid-template-columns: 1fr; }
+  .warnung p { grid-column: 1; }
   .anzeige { grid-template-columns: 1fr; }
   .ringe { display: grid; gap: 1.2rem; }
   .ringe li { grid-template-columns: 38vw minmax(0, 1fr); column-gap: 1.2rem; align-items: center; }
