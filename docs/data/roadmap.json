@@ -20,21 +20,21 @@
       "name": "Die erste komplette Runde",
       "beschreibung": "Absprung über der Insel, Zone, Beute, Kampf, Bots und Sieg.",
       "status": "in_arbeit",
-      "fortschritt_prozent": 83
+      "fortschritt_prozent": 85
     },
     {
       "id": "0.4.0",
       "name": "Die erste Insel",
       "beschreibung": "Eine vollständige Karte mit eigenem Look, Klang und Effekten.",
       "status": "in_arbeit",
-      "fortschritt_prozent": 11
+      "fortschritt_prozent": 15
     },
     {
       "id": "0.5.0",
       "name": "Family Royale",
       "beschreibung": "Teams, Spielarten, eigene Regeln und eigene Server gibt es schon. Jetzt machen wir sie rund.",
       "status": "in_arbeit",
-      "fortschritt_prozent": 12
+      "fortschritt_prozent": 27
     },
     {
       "id": "0.6.0",
@@ -48,7 +48,7 @@
       "name": "Version 1.0",
       "beschreibung": "Das vollständige Spiel mit allem, was oben steht.",
       "status": "in_arbeit",
-      "fortschritt_prozent": 8
+      "fortschritt_prozent": 11
     },
     {
       "id": "phase-8",
