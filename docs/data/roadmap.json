@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-30",
+  "stand": "2026-12-31",
   "meilensteine": [
     {
       "id": "0.1.0",
@@ -20,7 +20,7 @@
       "name": "Das fertige Spiel",
       "beschreibung": "Das vollständige Spiel. Alles, woran wir gerade arbeiten, kommt in diese Version.",
       "status": "in_arbeit",
-      "fortschritt_prozent": 78
+      "fortschritt_prozent": 79
     }
   ]
 }
